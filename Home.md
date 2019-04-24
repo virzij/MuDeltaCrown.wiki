@@ -1,1 +1,1 @@
-Welcome to the MuDeltaCrown wiki!
+# Welcome to the UC Irvine Kappa Sigma!
